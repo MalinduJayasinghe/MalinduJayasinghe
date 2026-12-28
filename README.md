@@ -12,7 +12,8 @@ I’m a software engineer who enjoys building clean, well-structured application
 
 ## 🌱 Currently
 - Studying for a Graduate Diploma in Software Engineering at IJSE
-- Exploring local AI models to build developer tools
+- Exploring local AI models to improve understanding
+- Attempting to learn Game Development with Godot
 
 ## 📫 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/malindujayasinghe/)
